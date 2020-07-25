@@ -4,15 +4,10 @@
 * 📎 **analyzer** <!-- check-tests: Add test docs below id=4ae5129184171d48c3c553847a8b0a61e34b66d5 -->
 
   * ✔️ `should parse all mocha files` <!-- check-tests: Add test docs below id=c82302f5a920c2188c51816f600e51871ce790fe -->
-
   * ✔️ `should parse all typescript files` <!-- check-tests: Add test docs below id=f2a7ee99324e95e75b3c29a9945602edbb2bcb4f -->
-
   * ✔️ `should exclude dir in file name if dir specified` <!-- check-tests: Add test docs below id=1c4bbe2ee7018dfba2a59e14f6d499540f9fc83a -->
-
   * ✔️ `should include full dir in file name` <!-- check-tests: Add test docs below id=151a0dd9ba72fed82b373074b51c07f8a788d2ca -->
-
   * ✔️ `should avoid node_modules` <!-- check-tests: Add test docs below id=d68c6b91a6135c91a2b0054e22e3201ca6e43356 -->
-
   * ✔️ `should not load dirs as files` <!-- check-tests: Add test docs below id=8525ccf9db995d2b31e8368a5dc4bc1e6e47d825 -->
 
 
