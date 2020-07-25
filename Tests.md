@@ -1,3 +1,4 @@
+Created by [Testomat.io](https://testomat.io/)
 
 📝 [tests/analyzer_test.js](https://github.com/testomatio/check-tests/tree/d4d06a9cb8f0b1a8ae38f5314c0c9779bdf07cbc/tests/analyzer_test.js) <!-- check-tests: Add test docs below id=ac5d49e6d44674d22fa084b404ecb5c0daaa9bfe -->
 * 📎 **analyzer** <!-- check-tests: Add test docs below id=4ae5129184171d48c3c553847a8b0a61e34b66d5 -->
