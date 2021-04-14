@@ -1,6 +1,6 @@
 Created by [Testomat.io](https://testomat.io/)
 
-📝 [tests/analyzer_test.js](https://github.com/testomatio/check-tests/tree/16bee49ec48a52c8856c58a4a6c400c2edcb2a97/tests/analyzer_test.js) <!-- check-tests: Add test docs below id=ac5d49e6d44674d22fa084b404ecb5c0daaa9bfe -->
+📝 [tests/analyzer_test.js](https://github.com/testomatio/check-tests/tree/1286de5508dda0ae7aed81de48211b64cf2cb7a8/tests/analyzer_test.js) <!-- check-tests: Add test docs below id=ac5d49e6d44674d22fa084b404ecb5c0daaa9bfe -->
 * 📎 **analyzer** <!-- check-tests: Add test docs below id=4ae5129184171d48c3c553847a8b0a61e34b66d5 -->
   * ✔️ `should parse all mocha files` <!-- check-tests: Add test docs below id=c82302f5a920c2188c51816f600e51871ce790fe -->
   * ✔️ `should parse all typescript files` <!-- check-tests: Add test docs below id=f2a7ee99324e95e75b3c29a9945602edbb2bcb4f -->
@@ -12,7 +12,7 @@ Created by [Testomat.io](https://testomat.io/)
   * 📎 **env variable params** <!-- check-tests: Add test docs below id=a2d6b93ae1dd86247b4ebaf120e285cfc6117d3f -->
     * ✔️ `should prepend a dir from env variable` <!-- check-tests: Add test docs below id=89117aaa2e25e1b56f240860b1d8c0d1b9370a4f -->
 
-📝 [tests/codeceptjs_test.js](https://github.com/testomatio/check-tests/tree/16bee49ec48a52c8856c58a4a6c400c2edcb2a97/tests/codeceptjs_test.js) <!-- check-tests: Add test docs below id=5bfe49c376eb996d988f5e97bbbdd5a95827ddbc -->
+📝 [tests/codeceptjs_test.js](https://github.com/testomatio/check-tests/tree/1286de5508dda0ae7aed81de48211b64cf2cb7a8/tests/codeceptjs_test.js) <!-- check-tests: Add test docs below id=5bfe49c376eb996d988f5e97bbbdd5a95827ddbc -->
 * 📎 **codeceptjs parser** <!-- check-tests: Add test docs below id=46d97963faf6a3868fc85ab668e75d243453b834 -->
   * 📎 **create todo tests** <!-- check-tests: Add test docs below id=13685175d9739f56f651c56ac2d1bf8ec567d75e -->
     * ✔️ `should parse codecept file` <!-- check-tests: Add test docs below id=8885db12aa259901b21fc166491f178213de8c13 -->
@@ -20,22 +20,22 @@ Created by [Testomat.io](https://testomat.io/)
   * 📎 **Parse CodeceptJS tags** <!-- check-tests: Add test docs below id=71825c05c5a9567fa6fbf7fdd07a4dc2c7c5bd70 -->
     * ✔️ `should include tags` <!-- check-tests: Add test docs below id=160b060957d3c212441861c7e14790fca862d2c4 -->
 
-📝 [tests/comment_test.js](https://github.com/testomatio/check-tests/tree/16bee49ec48a52c8856c58a4a6c400c2edcb2a97/tests/comment_test.js) <!-- check-tests: Add test docs below id=2109f7549c20efe090cbbb7772d8c8ec5ce70038 -->
+📝 [tests/comment_test.js](https://github.com/testomatio/check-tests/tree/1286de5508dda0ae7aed81de48211b64cf2cb7a8/tests/comment_test.js) <!-- check-tests: Add test docs below id=2109f7549c20efe090cbbb7772d8c8ec5ce70038 -->
 * 📎 **Comment** <!-- check-tests: Add test docs below id=f33f66c71de93afd8dd91f0ef7babd6776b8d65a -->
   * ✔️ `should refer to proper skipped line in comment` <!-- check-tests: Add test docs below id=68099fba54997f42af90f416afcf9de6cfc8a28e -->
 
-📝 [tests/decorator_test.js](https://github.com/testomatio/check-tests/tree/16bee49ec48a52c8856c58a4a6c400c2edcb2a97/tests/decorator_test.js) <!-- check-tests: Add test docs below id=3116da55a0418e6efe0f76a8fb7dedf8e51e1dc2 -->
+📝 [tests/decorator_test.js](https://github.com/testomatio/check-tests/tree/1286de5508dda0ae7aed81de48211b64cf2cb7a8/tests/decorator_test.js) <!-- check-tests: Add test docs below id=3116da55a0418e6efe0f76a8fb7dedf8e51e1dc2 -->
 * 📎 **Decorator** <!-- check-tests: Add test docs below id=4345a6956dfa04124ccd703e52685099f244aaff -->
   * ✔️ `should print markdown` <!-- check-tests: Add test docs below id=75439a36970146809ce901b37f766eedbc52cd14 -->
   * ✔️ `should print markdown2` <!-- check-tests: Add test docs below id=5d4eb2322ae8784f21873ee5e12fdc1102e733f3 -->
 
-📝 [tests/jasmine_test.js](https://github.com/testomatio/check-tests/tree/16bee49ec48a52c8856c58a4a6c400c2edcb2a97/tests/jasmine_test.js) <!-- check-tests: Add test docs below id=a8a282d99c12b0d66833cc5c15e3396801a37a10 -->
+📝 [tests/jasmine_test.js](https://github.com/testomatio/check-tests/tree/1286de5508dda0ae7aed81de48211b64cf2cb7a8/tests/jasmine_test.js) <!-- check-tests: Add test docs below id=a8a282d99c12b0d66833cc5c15e3396801a37a10 -->
 * 📎 **jasmine parser** <!-- check-tests: Add test docs below id=bb6dfd3dc2646a899ff844f8bf283a4ccf87a713 -->
   * 📎 **jasmine tests** <!-- check-tests: Add test docs below id=33fe7d596b8703b11c9551caa1aadffa2dafc575 -->
     * ✔️ `should parse jasmine file` <!-- check-tests: Add test docs below id=b7ed48ce779408a1c18c2d050bf055b6a10e50a6 -->
     * ✔️ `should include code` <!-- check-tests: Add test docs below id=459fdeb75c42d4cef7f89890dcc1e500d47dd479 -->
 
-📝 [tests/jest_test.js](https://github.com/testomatio/check-tests/tree/16bee49ec48a52c8856c58a4a6c400c2edcb2a97/tests/jest_test.js) <!-- check-tests: Add test docs below id=20623c6afb097fa9f0ffac22588e670535186830 -->
+📝 [tests/jest_test.js](https://github.com/testomatio/check-tests/tree/1286de5508dda0ae7aed81de48211b64cf2cb7a8/tests/jest_test.js) <!-- check-tests: Add test docs below id=20623c6afb097fa9f0ffac22588e670535186830 -->
 * 📎 **jest parser** <!-- check-tests: Add test docs below id=17d8979eaf9e40b151c3b85c22b5b9a30ae4a3a1 -->
   * 📎 **jest tests** <!-- check-tests: Add test docs below id=ccc0d2ea890912805b231703fd66859ab0879f1f -->
     * ✔️ `should parse jest file` <!-- check-tests: Add test docs below id=853340564ebfd23e67bc60d174c960112a812d13 -->
@@ -43,7 +43,7 @@ Created by [Testomat.io](https://testomat.io/)
   * 📎 **exclusive tests** <!-- check-tests: Add test docs below id=67d01f8818f05c69c4569e50dc5c4ecfc2639170 -->
     * ✔️ `should throw an error if a file contains .only` <!-- check-tests: Add test docs below id=c033e246bcf454d6d8299f4656e3b3426d6ecd99 -->
 
-📝 [tests/mocha_test.js](https://github.com/testomatio/check-tests/tree/16bee49ec48a52c8856c58a4a6c400c2edcb2a97/tests/mocha_test.js) <!-- check-tests: Add test docs below id=a530776e1a2963adf3a35aa8944da8da27142dd4 -->
+📝 [tests/mocha_test.js](https://github.com/testomatio/check-tests/tree/1286de5508dda0ae7aed81de48211b64cf2cb7a8/tests/mocha_test.js) <!-- check-tests: Add test docs below id=a530776e1a2963adf3a35aa8944da8da27142dd4 -->
 * 📎 **mocha parser** <!-- check-tests: Add test docs below id=3dc9560482dfe9c8467941f0146770cab82f917c -->
   * 📎 **mocha tests** <!-- check-tests: Add test docs below id=7d7e0d665a5f304fc4e4927af3eaae47ee09ae41 -->
     * ✔️ `should parse mocha file` <!-- check-tests: Add test docs below id=d96b32d4a33185f8bc0a085670a16d1165a6d77a -->
@@ -53,13 +53,13 @@ Created by [Testomat.io](https://testomat.io/)
   * 📎 **graphql tests** <!-- check-tests: Add test docs below id=26ed994d824fd4f400cf1a9f555d5b0e2d85343f -->
     * ✔️ `should parse codeceptjs internal test` <!-- check-tests: Add test docs below id=4bf728b0dcee1b24e6e75070895c839e18161de4 -->
 
-📝 [tests/testcafe_test.js](https://github.com/testomatio/check-tests/tree/16bee49ec48a52c8856c58a4a6c400c2edcb2a97/tests/testcafe_test.js) <!-- check-tests: Add test docs below id=89e5bc8bc1c32f74bd548328255c946e794a1ee3 -->
+📝 [tests/testcafe_test.js](https://github.com/testomatio/check-tests/tree/1286de5508dda0ae7aed81de48211b64cf2cb7a8/tests/testcafe_test.js) <!-- check-tests: Add test docs below id=89e5bc8bc1c32f74bd548328255c946e794a1ee3 -->
 * 📎 **testcafe parser** <!-- check-tests: Add test docs below id=5c51900fec2516754375d4c952b21bbea2a62466 -->
   * 📎 **Testcafe tests** <!-- check-tests: Add test docs below id=726e21e5ba9f51f1794d56c4975bf185ab21181f -->
     * ✔️ `should parse testcafe file` <!-- check-tests: Add test docs below id=c6f4e8e27bc427fabfdf00ad21129293b28b57ba -->
     * ✔️ `should include testcafe code` <!-- check-tests: Add test docs below id=324e62257173b113a67ab0d3ea7251af68c80039 -->
 
-📝 [tests/util_test.js](https://github.com/testomatio/check-tests/tree/16bee49ec48a52c8856c58a4a6c400c2edcb2a97/tests/util_test.js) <!-- check-tests: Add test docs below id=6c2b7a08d747bbd22b9b6d65a8ee8d70620065ed -->
+📝 [tests/util_test.js](https://github.com/testomatio/check-tests/tree/1286de5508dda0ae7aed81de48211b64cf2cb7a8/tests/util_test.js) <!-- check-tests: Add test docs below id=6c2b7a08d747bbd22b9b6d65a8ee8d70620065ed -->
 * 📎 **Utils** <!-- check-tests: Add test docs below id=be793ecbd34e92b4dba20b8f06571141f59c3196 -->
   * ✔️ `should add suite and test ids` <!-- check-tests: Add test docs below id=ca14a515d7883dc07b2c5022df606f5c9c818336 -->
   * ✔️ `should clean suite and test ids safely` <!-- check-tests: Add test docs below id=c1a73e8ee598472dc05659753a60d812e5abc929 -->
